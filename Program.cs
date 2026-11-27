@@ -12,7 +12,7 @@ namespace Reflection_Attribute_06_16_25
         {
             var stu = new Students();
             stu.age_ = 22;
-            stu.name_ = "David";
+            stu.name_ = "Vaqif";
 
             // Reflection
             
